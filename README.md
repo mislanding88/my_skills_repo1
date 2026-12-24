@@ -20,3 +20,4 @@
 ## 当前已收录技能
 
 - [`design/wps-ppt-workflow/SKILL.md`](design/wps-ppt-workflow/SKILL.md) — 使用 WPS MCP 新建、续做与修改 PPT 演示文稿的标准工作规范
+- [`design/comfyui-architecture-style-transfer/SKILL.md`](design/comfyui-architecture-style-transfer/SKILL.md) — CF 致敬系列 9 个 ComfyUI 建筑工作流、模型依赖与操作指南
